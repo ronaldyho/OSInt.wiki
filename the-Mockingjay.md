@@ -70,6 +70,8 @@ If you need one for WEB Browsing,
 ## BROWSER 
 Still use TOR Browser, but use it with a VPN solution. 
 
+Do not use your Mobile Device for browsing. Installing TOR on your mobile phone is an idea, but if you are paraniod, then don't do it. In the end, TOR is still designed by the US Government/Intelligence service, so its not 100% secured until you do all the additional PARANOID checks. 
+
 
 ## EMAILS 
 This will be funky, but I just thought of it. 
@@ -80,3 +82,6 @@ NAND - https://getnada.com/
 Guerrilla Mail - https://www.guerrillamail.com/      
 
 
+## ROUTING 
+
+Route all your data over zombie machines. You can use a virtual machine for this purpose ... but I will have to research on this. 
