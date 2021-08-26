@@ -47,6 +47,12 @@ SIGNAL Messenger - https://www.signal.org/
 Edward Snowden uses it. PERIOD.
 
 
+## Apps 
+
+Project Guardian - https://guardianproject.info/apps/
+
+There is even an app (Ripple) for your physical security. 
+
 ## EMAILS 
 Thunderbird with PGP encryption 
 
