@@ -47,6 +47,12 @@ SIGNAL Messenger - https://www.signal.org/
 Edward Snowden uses it. PERIOD.
 
 
+## EMAILS 
+Thunderbird with PGP encryption 
+
+You can use your basic gmail or outlook mail and you are still safe. Because PGP encrypts the data and all your PGP certs belong to you. 
+
+
 # PARANOID 
 
 ## Operating System 
@@ -63,5 +69,14 @@ If you need one for WEB Browsing,
 
 ## BROWSER 
 Still use TOR Browser, but use it with a VPN solution. 
+
+
+## EMAILS 
+This will be funky, but I just thought of it. 
+
+Use any of the disposable email addresses, then use PGP with it. 
+
+NAND - https://getnada.com/     
+Guerrilla Mail - https://www.guerrillamail.com/      
 
 
