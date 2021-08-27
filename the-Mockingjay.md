@@ -1,6 +1,4 @@
-I must declare that the following are merely TOOLs. Tools designed for scenarios in 1984, or a just safer environment for the Mockingjays. 
-
-I must also declare that I am a [Warrior of Light](https://paulocoelhoblog.com/2020/09/20/warrior-of-the-light-meditations/), but I also understand that whoever chances upon these information may be people who lurks within the shadows. Such are inevitable, but one needs to always move forward. 
+I must declare that the following are merely TOOLs. Tools designed for scenarios in George Orwell 1984, or a just safer environment for the Mockingjays. 
 
 The following information are split into 2 sections. There is SAFE and there is PARANOID. 
 When using PARANOID methods, it is okay to use in combination with SAFE. 
