@@ -20,7 +20,7 @@ Remember, try not to pick antivirus solutions that upload your data to the cloud
 The following are a list of AV scanners that are NOT RECOMMENDED for anyone to use. 
 **The easier way to use this list, will be to simply copy & paste**
 
-### June 2018
+### 2018
 Cloud based AV scanner:
 - *CM Security Lite*
 - *Bitdefender Antivirus free*
