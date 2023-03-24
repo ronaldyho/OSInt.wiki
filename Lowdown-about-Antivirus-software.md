@@ -212,11 +212,15 @@ Reportedly steals user information: ( https://blog.checkpoint.com/2017/09/18/doe
 	- China's software 
 	- China is infamous for havesting users' data 
 
-(The following use the same Bitdefender engine)
--   Chili Security
--   Emsisoft
--   STOPzilla
--   Total Defense
+
+-   Chili Security 
+     - (Uses the same Bitdefender engine)
+-   Emsisoft 
+     - (Uses the same Bitdefender engine)
+-   STOPzilla 
+     - (Uses the same Bitdefender engine)
+-   Total Defense 
+     - (Uses the same Bitdefender engine)
 
 - AVG / Avast 
 	- An incident in Dec 2019 shows that these two browser extensions are gathering "more data than necessary"
