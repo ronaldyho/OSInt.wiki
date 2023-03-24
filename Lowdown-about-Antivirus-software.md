@@ -5,8 +5,9 @@ It started on Jun 2016 when customers started giving feedback about their Anti-V
 
 Update: 24 Mar 2023 
 
-Please validate the following by going through here:
+AV-test will have a 3rd-party evaluation of AntiVirus solutions once in a while. Do check them to see if my list here still performs 100% for all categories. Its results will be available here:     
 https://www.av-test.org/en/
+
 
 - Norton Security and Antivirus
 - McAfee
