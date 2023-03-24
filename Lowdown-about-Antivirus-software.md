@@ -1,10 +1,3 @@
-h1. Description
-This is a continuous task for recording of Anti-virus scan results. 
-Please see CS-15 for the original purpose of scan.
-
-Some of the things we want to prevent include the following :
-- ON-2166 OnTalk flagged with "Android.Troj.tk_Stealer.a" virus
-
 # The story so far 
 It started on Jun 2016 when customers started giving feedback about their Anti-Virus (AV) software flagging our Apps to be/containing malware. As a consequence of that, we decide to investigate / lookout for AV solutions that are safe for internal usage. 
 
