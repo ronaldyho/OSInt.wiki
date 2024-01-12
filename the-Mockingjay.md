@@ -7,7 +7,7 @@ When using PARANOID methods, it is okay to use in combination with SAFE.
 
 # SAFE
 
-## VPN
+## VPN 
 Do not use any VPN solution that you can find in Play Store / App Store. Do not use any that you can find online. 
 VPN solutions are fundamentally a lie - all VPN servers know your IP Address & Activity. It is by design: thats how Client-Server architecture works; thats how the internet works. 
 
@@ -16,6 +16,10 @@ https://riseup.net/en/vpn
 
 Your best bet is really to use a safe OS (See PARANOID section below)
 
+(Ron:Jan 2024)
+I came across a solution known as Mullvad (mullvad.net/en)
+
+A few perks about this solution: (1) You only have an account number; no email no identifier (2) it comes with its own browser 
 
 ## BROWSER 
 
@@ -29,6 +33,12 @@ TOR browser allows you to access .onion sites. It is currently the best (and pro
 Use also, one of the non-tracking search engines.     
 
 You can use TOR with a VPN solution for additional anonymity. 
+
+(Ron:JAN 2024)
+A SECOND choice appeared recently (mullvad.net/en/browser) - this browser does not access the darkweb. If you are not intending to access the onion sites, this browser is not a bad choice. 
+
+Mullvad browser is developed with Tor project to create a browser designed with minimum fingerprinting. 
+
 
 ## Search Engine 
 
@@ -51,10 +61,14 @@ Project Guardian - https://guardianproject.info/apps/
 
 There is even an app (Ripple) for your physical security. 
 
+
 ## EMAILS 
 Thunderbird with PGP encryption 
 
-You can use your basic gmail or outlook mail and you are still safe. Because PGP encrypts the data and all your PGP certs belong to you. 
+Email Service: 
+I have some confidence in PROTONMAIL (proton.me/mail). Just remember that email services are intrinsically not private by default. Messages are frequently sent in clear. 
+
+Protonmail has a PGP option. 
 
 
 # PARANOID 
@@ -78,7 +92,7 @@ Do not use your Mobile Device for browsing. Installing TOR on your mobile phone 
 
 
 ## EMAILS 
-This will be funky, but I just thought of it. 
+This will be funky; in short - don't use an email solution 
 
 Use any of the disposable email addresses, then use PGP with it. 
 
@@ -86,6 +100,15 @@ NAND - https://getnada.com/
 Guerrilla Mail - https://www.guerrillamail.com/      
 
 
+## Messaging 
+
+Signal App (signal.org/download)
+
+They have a debian version for the machine. 
+
+
 ## ROUTING 
+
+See above for VPN solution.
 
 Route all your data over zombie machines. You can use a virtual machine for this purpose ... but I will have to research on this. 
